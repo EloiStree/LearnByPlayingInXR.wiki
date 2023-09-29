@@ -21,6 +21,7 @@ All the video you need are going to be there.
 
 ----------------------------------------------------
 
+
 ## What to learn, what to teach ?
 
 I have hundred of topic to learn and hundred I can already teach and share with you.   
