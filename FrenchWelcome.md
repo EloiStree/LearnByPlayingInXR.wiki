@@ -10,8 +10,7 @@ Vous pourrez donc trouver exceptionnellement des ateliers en Français.
 Je vous invite à aller jeter un coup d'oeil à mes formations précédents si cela vous intéresse.  
 Archive: https://github.com/EloiStree/Teaching  
 
-La dernier formation que j'ai construit était dans le cadre d'un hackathon pour le Quest 2 sur Oculus
- Quest. Je vous invite à la regarde si vous désirez commencer quelque part à l'aide d'une de mes vidéos :  
+La dernier formation que j'ai construit était dans le cadre d'un hackathon pour le Quest 2. Je vous invite à la regarde si vous désirez commencer quelque part à l'aide d'une de mes vidéos :  
 
 Playlist de la [NoCodeJam](https://www.youtube.com/watch?v=16VoZuS4iHA&list=PLjoWUDFutpQlFwyefbOWuOYNxzXn23XM2):
  https://www.youtube.com/watch?v=16VoZuS4iHA&list=PLjoWUDFutpQlFwyefbOWuOYNxzXn23XM2
