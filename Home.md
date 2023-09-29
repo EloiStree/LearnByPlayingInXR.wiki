@@ -28,7 +28,7 @@ All the video you need are going to be there.
 I have hundred of topic to learn and hundred I can already teach and share with you.   
 So let's list what could be a workshop to work on together.     
  
-[Work in progress](https://cdn-icons-png.flaticon.com/512/5578/5578568.png)
+![Work in progress](https://cdn-icons-png.flaticon.com/512/5578/5578568.png)
 
 
 
