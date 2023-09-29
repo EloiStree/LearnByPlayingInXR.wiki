@@ -13,5 +13,5 @@ La dernière formation que j'ai construite était dans le cadre d'un hackathon p
 Playlist de la [NoCodeJam](https://www.youtube.com/watch?v=16VoZuS4iHA&list=PLjoWUDFutpQlFwyefbOWuOYNxzXn23XM2):
 [https://www.youtube.com/watch?v=16VoZuS4iHA&list=PLjoWUDFutpQlFwyefbOWuOYNxzXn23XM2](https://www.youtube.com/watch?v=16VoZuS4iHA&list=PLjoWUDFutpQlFwyefbOWuOYNxzXn23XM2)
 
-Atelier et code sur GitHub:
- https://github.com/EloiStree/2023_03_03_HelloNoCodeJamXR  
+Atelier et code sur GitHub:  
+ https://github.com/EloiStree/2023_03_03_HelloNoCodeJamXR    
