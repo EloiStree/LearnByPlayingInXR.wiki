@@ -7,7 +7,7 @@ I invite your to read first the [Welcome note of the guide](https://github.com/E
 
 
 As we are going to learn for a while together in this adventure.   
-Feel free to contact me at anytime on [Discord](eloistree.github.io/r/discord). 
+Feel free to contact me at anytime on [Discord](https://eloistree.github.io/r/discord). 
 
 You can also find lot's of help of the community on the [Lynx Unofficial Discord] (https://discord.gg/xqVsBf8w7R) and the [Oculus Start Discord](https://discord.gg/unity). 
 
